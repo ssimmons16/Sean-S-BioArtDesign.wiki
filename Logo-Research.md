@@ -8,8 +8,14 @@ I came across a couple different types of fungus that share the ability to glow 
 
 In search for a better fungus to fit my needs I found the Armillaria mellea. This mushroom is also known as the honey fungus and is commonly found in temperate regions and has been commonly seen in New Hampshire. Also known as the honey fungus, this mushroom is edible. In my research I found that this fungus is bioluminescent by secreting a glowing mycelium also known as “fox fire”. This fungus grows mostly on dead wood and can also grow in open spaces but is uncommon. If I can properly feed this fungus creating a sign from dead logs could potentially work to make a sign that would glow at night.
 
+SLIME MOLD
+
 ![](https://i.ytimg.com/vi/F3z_mdaQ5ac/hqdefault.jpg)
 
+stipticus
+
 ![](http://www.plantpath.cornell.edu/PhotoLab/Stills/fullsize/Panellus.jpg)
+
+mellea
 
 ![](http://www.first-nature.com/fungi/images/physalacriaceae/armillaria-mellea4.jpg)
