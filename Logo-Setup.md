@@ -10,6 +10,7 @@ Keep petri dishes containing the letter shapes in a darkened incubator at room t
 The kit states that there should be growth in 1 week, and glowing mycelium in 2 weeks.
 
 The Setup:
+
 https://www.facebook.com/photo.php?fbid=1164399606911884&set=ms.c.eJxFzNkJADEMA9GOFiuRfPTf2EJM4t8HM4BzV7l5AZn8cGErUsKALWohH7BhEp6EMdBTe1AHQheip5Y~%3BTa8bgg~-~-.bps.a.1164399593578552.1073741827.100000255669663&type=3&theater
 
 
